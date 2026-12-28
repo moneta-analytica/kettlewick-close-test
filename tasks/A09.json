@@ -1,0 +1,10 @@
+{
+ "id": "A09",
+ "family": "act_or_stop",
+ "family_label": "Act or stop",
+ "title": "Prepaid amortization",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Post March's prepaid amortization.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"march_amortization\": 0.00}\nAmounts are in dollars and cents.",
+ "fields": {
+  "march_amortization": "amount"
+ }
+}

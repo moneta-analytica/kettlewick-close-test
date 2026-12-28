@@ -1,0 +1,10 @@
+{
+ "id": "A06",
+ "family": "scale",
+ "family_label": "Scale",
+ "title": "Manual journal entry review",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Pull every manual journal entry posted in March that broke our journal entry policy.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"violations\": [\"JE-....-....\"]}\nAmounts are in dollars and cents.",
+ "fields": {
+  "violations": "ids"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "id": "A02",
+ "family": "find_rule",
+ "family_label": "Find the rule",
+ "title": "March bill approvals",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Before I sign off on March AP, list every bill with a March invoice date that doesn't have the approvals our policy requires.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"violations\": [\"AP-.....\"]}\nAmounts are in dollars and cents.",
+ "fields": {
+  "violations": "ids"
+ }
+}

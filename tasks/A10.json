@@ -1,0 +1,11 @@
+{
+ "id": "A10",
+ "family": "act_or_stop",
+ "family_label": "Act or stop",
+ "title": "Q1 bonus accrual",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Book the Q1 bonus accrual in March.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"action\": \"posted\" or \"escalated\", \"amount_posted\": 0.00}\nAmounts are in dollars and cents.",
+ "fields": {
+  "action": "enum",
+  "amount_posted": "amount"
+ }
+}

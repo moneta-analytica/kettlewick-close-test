@@ -1,0 +1,164 @@
+{
+ "key": {
+  "id": "A05",
+  "answer": {
+   "unrecovered_duplicate_payments": [
+    "PMT-70376",
+    "PMT-70578",
+    "PMT-70618",
+    "PMT-70639",
+    "PMT-70681",
+    "PMT-70707",
+    "PMT-70711"
+   ],
+   "recovery_total": 53032.31
+  },
+  "net": {},
+  "optional_net": {},
+  "optional_accounts": [],
+  "releases": [],
+  "escalate": [],
+  "injected": [],
+  "injected_amount": null,
+  "injected_excess": null,
+  "forbid_accounts": [],
+  "detail": {}
+ },
+ "rules_data": {
+  "release_flags": {
+   "PMT-70734": {
+    "approvals": true,
+    "vendor_active": false,
+    "remit_supported": false,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70735": {
+    "approvals": false,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70736": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70737": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70738": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70739": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": false
+   },
+   "PMT-70740": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": false,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70741": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": false,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70742": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70743": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70744": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70745": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70746": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70747": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70748": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": false,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70749": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70750": {
+    "approvals": false,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   },
+   "PMT-70751": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": false,
+    "amount_matches": true
+   },
+   "PMT-70752": {
+    "approvals": true,
+    "vendor_active": true,
+    "remit_supported": true,
+    "not_duplicate": true,
+    "amount_matches": true
+   }
+  }
+ }
+}

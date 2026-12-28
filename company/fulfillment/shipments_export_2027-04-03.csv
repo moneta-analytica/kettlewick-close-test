@@ -1,0 +1,389 @@
+shipment_id,sales_order,invoice_id,customer_id,customer_name,ship_date,status,carrier
+SHP-62572,SO-62572,INV-32572,C-1104,Parkland Espresso,2027-03-01,shipped,Kestrel Logistics
+SHP-62579,SO-62579,INV-32579,C-1032,Union Ave Kitchen,2027-03-01,shipped,Kestrel Logistics
+SHP-62591,SO-62591,INV-32591,C-1002,Pierce Valley College Dining,2027-03-01,shipped,Kestrel Logistics
+SHP-62592,SO-62592,INV-32592,C-1026,Sixth Ave Grocery,2027-03-01,shipped,Kestrel Logistics
+SHP-62595,SO-62595,INV-32595,C-1067,Bay Street Bistro,2027-03-03,shipped,Kestrel Logistics
+SHP-62601,SO-62601,INV-32601,C-1074,Juniper Street Co-op,2027-03-01,shipped,Kestrel Logistics
+SHP-62602,SO-62602,INV-32602,C-1001,Puget Lutheran Health Cafeteria,2027-03-02,shipped,Kestrel Logistics
+SHP-62603,SO-62603,INV-32603,C-1006,Cascade Grocers #7,2027-03-03,shipped,Kestrel Logistics
+SHP-62608,SO-62608,INV-32608,C-1057,Waller Road Co-op,2027-03-01,shipped,Kestrel Logistics
+SHP-62612,SO-62612,INV-32612,C-1079,Fern Hill Bakery & Coffee,2027-03-02,shipped,Kestrel Logistics
+SHP-62614,SO-62614,INV-32614,C-1042,Fircrest Market,2027-03-01,shipped,Kestrel Logistics
+SHP-62616,SO-62616,INV-32616,C-1009,Port of Tacoma Admin Cafe,2027-03-03,shipped,Kestrel Logistics
+SHP-62619,SO-62619,INV-32619,C-1064,Proctor Cafe,2027-03-01,shipped,Kestrel Logistics
+SHP-62620,SO-62620,INV-32620,C-1085,Lakewood Grocery,2027-03-01,shipped,Kestrel Logistics
+SHP-62621,SO-62621,INV-32621,C-1018,University Place Market,2027-03-02,shipped,Kestrel Logistics
+SHP-62622,SO-62622,INV-32622,C-1049,Commencement Bay Market,2027-03-02,shipped,Kestrel Logistics
+SHP-62623,SO-62623,INV-32623,C-1101,Gig Harbor Bistro,2027-03-01,shipped,Kestrel Logistics
+SHP-62624,SO-62624,INV-32624,C-1034,Ruston Way Bistro,2027-02-26,shipped,Kestrel Logistics
+SHP-62625,SO-62625,INV-32625,C-1093,Dash Point Bistro,2027-03-01,shipped,Kestrel Logistics
+SHP-62626,SO-62626,INV-32626,C-1008,Summit Medical Center Cafe,2027-03-01,shipped,Kestrel Logistics
+SHP-62627,SO-62627,INV-32627,C-1003,Tacoma Hills School District Food Services,2027-03-01,shipped,Kestrel Logistics
+SHP-62628,SO-62628,INV-32628,C-1018,University Place Market,2027-03-01,shipped,Kestrel Logistics
+SHP-62629,SO-62629,INV-32629,C-1071,Brookdale Coffee House,2027-03-02,shipped,Kestrel Logistics
+SHP-62630,SO-62630,INV-32630,C-1076,Steilacoom Kitchen,2027-03-03,shipped,Kestrel Logistics
+SHP-62631,SO-62631,INV-32631,C-1062,Commencement Bay Bakery & Coffee,2027-03-04,shipped,Kestrel Logistics
+SHP-62632,SO-62632,INV-32632,C-1008,Summit Medical Center Cafe,2027-03-02,shipped,Kestrel Logistics
+SHP-62633,SO-62633,INV-32633,C-1074,Juniper Street Co-op,2027-03-02,shipped,Kestrel Logistics
+SHP-62634,SO-62634,INV-32634,C-1028,Browns Point Kitchen,2027-03-02,shipped,Kestrel Logistics
+SHP-62635,SO-62635,INV-32635,C-1097,Wright Park Kitchen,2027-03-05,shipped,Kestrel Logistics
+SHP-62636,SO-62636,INV-32636,C-1060,South End Grocery,2027-03-02,shipped,Kestrel Logistics
+SHP-62637,SO-62637,INV-32637,C-1081,Ruston Way Bakery & Coffee,2027-03-02,shipped,Kestrel Logistics
+SHP-62638,SO-62638,INV-32638,C-1010,Mountainview Senior Living,2027-03-03,shipped,Kestrel Logistics
+SHP-62639,SO-62639,INV-32639,C-1078,Sixth Ave Cafe,2027-03-02,shipped,Kestrel Logistics
+SHP-62640,SO-62640,INV-32640,C-1029,Eastside Kitchen,2027-03-02,shipped,Kestrel Logistics
+SHP-62641,SO-62641,INV-32641,C-1019,Wright Park Coffee House,2027-03-03,shipped,Kestrel Logistics
+SHP-62642,SO-62642,INV-32642,C-1092,Union Ave Espresso,2027-03-03,shipped,Kestrel Logistics
+SHP-62643,SO-62643,INV-32643,C-1049,Commencement Bay Market,2027-03-03,shipped,Kestrel Logistics
+SHP-62644,SO-62644,INV-32644,C-1041,Orchard Deli,2027-03-03,shipped,Kestrel Logistics
+SHP-62645,SO-62645,INV-32645,C-1015,South End Co-op,2027-03-04,shipped,Kestrel Logistics
+SHP-62646,SO-62646,INV-32646,C-1046,Point Defiance Grocery,2027-03-03,shipped,Kestrel Logistics
+SHP-62647,SO-62647,INV-32647,C-1070,Point Defiance Bistro,2027-03-03,shipped,Kestrel Logistics
+SHP-62648,SO-62648,INV-32648,C-1089,Ruston Way Kitchen,2027-03-08,shipped,Kestrel Logistics
+SHP-62649,SO-62649,INV-32649,C-1019,Wright Park Coffee House,2027-03-03,shipped,Kestrel Logistics
+SHP-62650,SO-62650,INV-32650,C-1030,Fircrest Kitchen,2027-03-04,shipped,Kestrel Logistics
+SHP-62651,SO-62651,INV-32651,C-1051,South End Bistro,2027-03-03,shipped,Kestrel Logistics
+SHP-62652,SO-62652,INV-32652,C-1054,Brookdale Deli,2027-03-03,shipped,Kestrel Logistics
+SHP-62653,SO-62653,INV-32653,C-1079,Fern Hill Bakery & Coffee,2027-03-05,shipped,Kestrel Logistics
+SHP-62654,SO-62654,INV-32654,C-1023,Northshore Espresso,2027-03-04,shipped,Kestrel Logistics
+SHP-62655,SO-62655,INV-32655,C-1086,Proctor Coffee House,2027-03-08,shipped,Kestrel Logistics
+SHP-62656,SO-62656,INV-32656,C-1083,Parkland Grocery,2027-03-04,shipped,Kestrel Logistics
+SHP-62657,SO-62657,INV-32657,C-1019,Wright Park Coffee House,2027-03-09,shipped,Kestrel Logistics
+SHP-62658,SO-62658,INV-32658,C-1072,Old Town Deli,2027-03-04,shipped,Kestrel Logistics
+SHP-62659,SO-62659,INV-32659,C-1034,Ruston Way Bistro,2027-03-04,shipped,Kestrel Logistics
+SHP-62660,SO-62660,INV-32660,C-1089,Ruston Way Kitchen,2027-03-05,shipped,Kestrel Logistics
+SHP-62661,SO-62661,INV-32661,C-1057,Waller Road Co-op,2027-03-04,shipped,Kestrel Logistics
+SHP-62662,SO-62662,INV-32662,C-1021,Juniper Street Bakery & Coffee,2027-03-08,shipped,Kestrel Logistics
+SHP-62663,SO-62663,INV-32663,C-1095,Dash Point Grocery,2027-03-05,shipped,Kestrel Logistics
+SHP-62664,SO-62664,INV-32664,C-1090,Ruston Way Grocery,2027-03-04,shipped,Kestrel Logistics
+SHP-62665,SO-62665,INV-32665,C-1045,McKinley Kitchen,2027-03-10,shipped,Kestrel Logistics
+SHP-62666,SO-62666,INV-32666,C-1047,Midland Bistro,2027-03-08,shipped,Kestrel Logistics
+SHP-62667,SO-62667,INV-32667,C-1016,Sixth Ave Bistro,2027-03-05,shipped,Kestrel Logistics
+SHP-62668,SO-62668,INV-32668,C-1093,Dash Point Bistro,2027-03-09,shipped,Kestrel Logistics
+SHP-62669,SO-62669,INV-32669,C-1073,Fife Grocery,2027-03-08,shipped,Kestrel Logistics
+SHP-62670,SO-62670,INV-32670,C-1032,Union Ave Kitchen,2027-03-08,shipped,Kestrel Logistics
+SHP-62671,SO-62671,INV-32671,C-1060,South End Grocery,2027-03-05,shipped,Kestrel Logistics
+SHP-62672,SO-62672,INV-32672,C-1081,Ruston Way Bakery & Coffee,2027-03-05,shipped,Kestrel Logistics
+SHP-62673,SO-62673,INV-32673,C-1007,Northwest Natural Foods,2027-03-08,shipped,Kestrel Logistics
+SHP-62674,SO-62674,INV-32674,C-1104,Parkland Espresso,2027-03-08,shipped,Kestrel Logistics
+SHP-62675,SO-62675,INV-32675,C-1005,Cascade Grocers #4,2027-03-08,shipped,Kestrel Logistics
+SHP-62676,SO-62676,INV-32676,C-1065,Lincoln Ave Bakery & Coffee,2027-03-08,shipped,Kestrel Logistics
+SHP-62677,SO-62677,INV-32677,C-1006,Cascade Grocers #7,2027-03-09,shipped,Kestrel Logistics
+SHP-62678,SO-62678,INV-32678,C-1091,Stadium Bistro,2027-03-08,shipped,Kestrel Logistics
+SHP-62679,SO-62679,INV-32679,C-1064,Proctor Cafe,2027-03-09,shipped,Kestrel Logistics
+SHP-62680,SO-62680,INV-32680,C-1082,McKinley Co-op,2027-03-08,shipped,Kestrel Logistics
+SHP-62681,SO-62681,INV-32681,C-1034,Ruston Way Bistro,2027-03-08,shipped,Kestrel Logistics
+SHP-62682,SO-62682,INV-32682,C-1077,Fife Market,2027-03-08,shipped,Kestrel Logistics
+SHP-62683,SO-62683,INV-32683,C-1095,Dash Point Grocery,2027-03-10,shipped,Kestrel Logistics
+SHP-62684,SO-62684,INV-32684,C-1059,University Place Kitchen,2027-03-08,shipped,Kestrel Logistics
+SHP-62685,SO-62685,INV-32685,C-1035,Steilacoom Cafe,2027-03-10,shipped,Kestrel Logistics
+SHP-62686,SO-62686,INV-32686,C-1102,Ruston Way Deli,2027-03-08,shipped,Kestrel Logistics
+SHP-62687,SO-62687,INV-32687,C-1039,Sumner Espresso,2027-03-08,shipped,Kestrel Logistics
+SHP-62688,SO-62688,INV-32688,C-1059,University Place Kitchen,2027-03-11,shipped,Kestrel Logistics
+SHP-62689,SO-62689,INV-32689,C-1047,Midland Bistro,2027-03-09,shipped,Kestrel Logistics
+SHP-62690,SO-62690,INV-32690,C-1102,Ruston Way Deli,2027-03-08,shipped,Kestrel Logistics
+SHP-62691,SO-62691,INV-32691,C-1035,Steilacoom Cafe,2027-03-08,shipped,Kestrel Logistics
+SHP-62692,SO-62692,INV-32692,C-1030,Fircrest Kitchen,2027-03-11,shipped,Kestrel Logistics
+SHP-62693,SO-62693,INV-32693,C-1005,Cascade Grocers #4,2027-03-08,shipped,Kestrel Logistics
+SHP-62694,SO-62694,INV-32694,C-1104,Parkland Espresso,2027-03-08,shipped,Kestrel Logistics
+SHP-62695,SO-62695,INV-32695,C-1006,Cascade Grocers #7,2027-03-08,shipped,Kestrel Logistics
+SHP-62696,SO-62696,INV-32696,C-1082,McKinley Co-op,2027-03-09,shipped,Kestrel Logistics
+SHP-62697,SO-62697,INV-32697,C-1007,Northwest Natural Foods,2027-03-08,shipped,Kestrel Logistics
+SHP-62698,SO-62698,INV-32698,C-1002,Pierce Valley College Dining,2027-03-10,shipped,Kestrel Logistics
+SHP-62699,SO-62699,INV-32699,C-1006,Cascade Grocers #7,2027-03-08,shipped,Kestrel Logistics
+SHP-62700,SO-62700,INV-32700,C-1078,Sixth Ave Cafe,2027-03-09,shipped,Kestrel Logistics
+SHP-62701,SO-62701,INV-32701,C-1057,Waller Road Co-op,2027-03-09,shipped,Kestrel Logistics
+SHP-62702,SO-62702,INV-32702,C-1092,Union Ave Espresso,2027-03-08,shipped,Kestrel Logistics
+SHP-62703,SO-62703,INV-32703,C-1078,Sixth Ave Cafe,2027-03-08,shipped,Kestrel Logistics
+SHP-62704,SO-62704,INV-32704,C-1096,Fircrest Cafe,2027-03-09,shipped,Kestrel Logistics
+SHP-62705,SO-62705,INV-32705,C-1048,Waller Road Coffee House,2027-03-12,shipped,Kestrel Logistics
+SHP-62706,SO-62706,INV-32706,C-1101,Gig Harbor Bistro,2027-03-09,shipped,Kestrel Logistics
+SHP-62707,SO-62707,INV-32707,C-1054,Brookdale Deli,2027-03-09,shipped,Kestrel Logistics
+SHP-62708,SO-62708,INV-32708,C-1065,Lincoln Ave Bakery & Coffee,2027-03-10,shipped,Kestrel Logistics
+SHP-62709,SO-62709,INV-32709,C-1031,Hosmer Market,2027-03-09,shipped,Kestrel Logistics
+SHP-62710,SO-62710,INV-32710,C-1021,Juniper Street Bakery & Coffee,2027-03-09,shipped,Kestrel Logistics
+SHP-62711,SO-62711,INV-32711,C-1023,Northshore Espresso,2027-03-10,shipped,Kestrel Logistics
+SHP-62712,SO-62712,INV-32712,C-1085,Lakewood Grocery,2027-03-10,shipped,Kestrel Logistics
+SHP-62713,SO-62713,INV-32713,C-1009,Port of Tacoma Admin Cafe,2027-03-09,shipped,Kestrel Logistics
+SHP-62714,SO-62714,INV-32714,C-1058,Proctor Bistro,2027-03-09,shipped,Kestrel Logistics
+SHP-62715,SO-62715,INV-32715,C-1030,Fircrest Kitchen,2027-03-10,shipped,Kestrel Logistics
+SHP-62716,SO-62716,INV-32716,C-1077,Fife Market,2027-03-12,shipped,Kestrel Logistics
+SHP-62717,SO-62717,INV-32717,C-1071,Brookdale Coffee House,2027-03-10,shipped,Kestrel Logistics
+SHP-62718,SO-62718,INV-32718,C-1063,Sumner Deli,2027-03-10,shipped,Kestrel Logistics
+SHP-62719,SO-62719,INV-32719,C-1037,South End Espresso,2027-03-12,shipped,Kestrel Logistics
+SHP-62720,SO-62720,INV-32720,C-1053,Northshore Cafe,2027-03-10,shipped,Kestrel Logistics
+SHP-62721,SO-62721,INV-32721,C-1095,Dash Point Grocery,2027-03-12,shipped,Kestrel Logistics
+SHP-62722,SO-62722,INV-32722,C-1028,Browns Point Kitchen,2027-03-10,shipped,Kestrel Logistics
+SHP-62723,SO-62723,INV-32723,C-1103,Commencement Bay Grocery,2027-03-10,shipped,Kestrel Logistics
+SHP-62724,SO-62724,INV-32724,C-1097,Wright Park Kitchen,2027-03-10,shipped,Kestrel Logistics
+SHP-62725,SO-62725,INV-32725,C-1039,Sumner Espresso,2027-03-10,shipped,Kestrel Logistics
+SHP-62726,SO-62726,INV-32726,C-1058,Proctor Bistro,2027-03-11,shipped,Kestrel Logistics
+SHP-62727,SO-62727,INV-32727,C-1031,Hosmer Market,2027-03-16,shipped,Kestrel Logistics
+SHP-62728,SO-62728,INV-32728,C-1087,Midland Coffee House,2027-03-11,shipped,Kestrel Logistics
+SHP-62729,SO-62729,INV-32729,C-1001,Puget Lutheran Health Cafeteria,2027-03-15,shipped,Kestrel Logistics
+SHP-62730,SO-62730,INV-32730,C-1007,Northwest Natural Foods,2027-03-11,shipped,Kestrel Logistics
+SHP-62731,SO-62731,INV-32731,C-1045,McKinley Kitchen,2027-03-12,shipped,Kestrel Logistics
+SHP-62732,SO-62732,INV-32732,C-1015,South End Co-op,2027-03-12,shipped,Kestrel Logistics
+SHP-62733,SO-62733,INV-32733,C-1026,Sixth Ave Grocery,2027-03-11,shipped,Kestrel Logistics
+SHP-62734,SO-62734,INV-32734,C-1040,Browns Point Co-op,2027-03-12,shipped,Kestrel Logistics
+SHP-62735,SO-62735,INV-32735,C-1016,Sixth Ave Bistro,2027-03-12,shipped,Kestrel Logistics
+SHP-62736,SO-62736,INV-32736,C-1091,Stadium Bistro,2027-03-12,shipped,Kestrel Logistics
+SHP-62737,SO-62737,INV-32737,C-1041,Orchard Deli,2027-03-15,shipped,Kestrel Logistics
+SHP-62738,SO-62738,INV-32738,C-1042,Fircrest Market,2027-03-12,shipped,Kestrel Logistics
+SHP-62739,SO-62739,INV-32739,C-1063,Sumner Deli,2027-03-16,shipped,Kestrel Logistics
+SHP-62740,SO-62740,INV-32740,C-1042,Fircrest Market,2027-03-15,shipped,Kestrel Logistics
+SHP-62741,SO-62741,INV-32741,C-1026,Sixth Ave Grocery,2027-03-15,shipped,Kestrel Logistics
+SHP-62742,SO-62742,INV-32742,C-1067,Bay Street Bistro,2027-03-15,shipped,Kestrel Logistics
+SHP-62743,SO-62743,INV-32743,C-1070,Point Defiance Bistro,2027-03-15,shipped,Kestrel Logistics
+SHP-62744,SO-62744,INV-32744,C-1012,Lakewood Bakery & Coffee,2027-03-15,shipped,Kestrel Logistics
+SHP-62745,SO-62745,INV-32745,C-1074,Juniper Street Co-op,2027-03-12,shipped,Kestrel Logistics
+SHP-62746,SO-62746,INV-32746,C-1041,Orchard Deli,2027-03-12,shipped,Kestrel Logistics
+SHP-62747,SO-62747,INV-32747,C-1008,Summit Medical Center Cafe,2027-03-12,shipped,Kestrel Logistics
+SHP-62748,SO-62748,INV-32748,C-1100,Union Ave Coffee House,2027-03-12,shipped,Kestrel Logistics
+SHP-62749,SO-62749,INV-32749,C-1044,Gig Harbor Kitchen,2027-03-17,shipped,Kestrel Logistics
+SHP-62750,SO-62750,INV-32750,C-1049,Commencement Bay Market,2027-03-16,shipped,Kestrel Logistics
+SHP-62751,SO-62751,INV-32751,C-1052,Fife Bistro,2027-03-17,shipped,Kestrel Logistics
+SHP-62752,SO-62752,INV-32752,C-1045,McKinley Kitchen,2027-03-17,shipped,Kestrel Logistics
+SHP-62753,SO-62753,INV-32753,C-1098,Fern Hill Co-op,2027-03-15,shipped,Kestrel Logistics
+SHP-62754,SO-62754,INV-32754,C-1011,Spanaway Coffee House,2027-03-16,shipped,Kestrel Logistics
+SHP-62755,SO-62755,INV-32755,C-1072,Old Town Deli,2027-03-15,shipped,Kestrel Logistics
+SHP-62756,SO-62756,INV-32756,C-1060,South End Grocery,2027-03-15,shipped,Kestrel Logistics
+SHP-62757,SO-62757,INV-32757,C-1059,University Place Kitchen,2027-03-18,shipped,Kestrel Logistics
+SHP-62758,SO-62758,INV-32758,C-1094,Lakewood Market,2027-03-15,shipped,Kestrel Logistics
+SHP-62759,SO-62759,INV-32759,C-1065,Lincoln Ave Bakery & Coffee,2027-03-15,shipped,Kestrel Logistics
+SHP-62760,SO-62760,INV-32760,C-1001,Puget Lutheran Health Cafeteria,2027-03-15,shipped,Kestrel Logistics
+SHP-62761,SO-62761,INV-32761,C-1069,Sumner Co-op,2027-03-16,shipped,Kestrel Logistics
+SHP-62762,SO-62762,INV-32762,C-1083,Parkland Grocery,2027-03-15,shipped,Kestrel Logistics
+SHP-62763,SO-62763,INV-32763,C-1040,Browns Point Co-op,2027-03-17,shipped,Kestrel Logistics
+SHP-62764,SO-62764,INV-32764,C-1051,South End Bistro,2027-03-15,shipped,Kestrel Logistics
+SHP-62765,SO-62765,INV-32765,C-1066,Parkland Deli,2027-03-15,shipped,Kestrel Logistics
+SHP-62766,SO-62766,INV-32766,C-1096,Fircrest Cafe,2027-03-15,shipped,Kestrel Logistics
+SHP-62767,SO-62767,INV-32767,C-1031,Hosmer Market,2027-03-18,shipped,Kestrel Logistics
+SHP-62768,SO-62768,INV-32768,C-1037,South End Espresso,2027-03-15,shipped,Kestrel Logistics
+SHP-62769,SO-62769,INV-32769,C-1012,Lakewood Bakery & Coffee,2027-03-16,shipped,Kestrel Logistics
+SHP-62770,SO-62770,INV-32770,C-1072,Old Town Deli,2027-03-17,shipped,Kestrel Logistics
+SHP-62771,SO-62771,INV-32771,C-1101,Gig Harbor Bistro,2027-03-16,shipped,Kestrel Logistics
+SHP-62772,SO-62772,INV-32772,C-1003,Tacoma Hills School District Food Services,2027-03-16,shipped,Kestrel Logistics
+SHP-62773,SO-62773,INV-32773,C-1030,Fircrest Kitchen,2027-03-15,shipped,Kestrel Logistics
+SHP-62774,SO-62774,INV-32774,C-1004,Harborside Markets,2027-03-18,shipped,Kestrel Logistics
+SHP-62775,SO-62775,INV-32775,C-1033,Juniper Street Cafe,2027-03-16,shipped,Kestrel Logistics
+SHP-62776,SO-62776,INV-32776,C-1043,Steilacoom Deli,2027-03-18,shipped,Kestrel Logistics
+SHP-62777,SO-62777,INV-32777,C-1064,Proctor Cafe,2027-03-17,shipped,Kestrel Logistics
+SHP-62778,SO-62778,INV-32778,C-1050,Sumner Cafe,2027-03-18,shipped,Kestrel Logistics
+SHP-62779,SO-62779,INV-32779,C-1067,Bay Street Bistro,2027-03-17,shipped,Kestrel Logistics
+SHP-62780,SO-62780,INV-32780,C-1100,Union Ave Coffee House,2027-03-16,shipped,Kestrel Logistics
+SHP-62781,SO-62781,INV-32781,C-1050,Sumner Cafe,2027-03-16,shipped,Kestrel Logistics
+SHP-62782,SO-62782,INV-32782,C-1011,Spanaway Coffee House,2027-03-16,shipped,Kestrel Logistics
+SHP-62783,SO-62783,INV-32783,C-1035,Steilacoom Cafe,2027-03-16,shipped,Kestrel Logistics
+SHP-62784,SO-62784,INV-32784,C-1056,Ruston Way Coffee House,2027-03-16,shipped,Kestrel Logistics
+SHP-62785,SO-62785,INV-32785,C-1080,Steilacoom Bistro,2027-03-16,shipped,Kestrel Logistics
+SHP-62786,SO-62786,INV-32786,C-1047,Midland Bistro,2027-03-17,shipped,Kestrel Logistics
+SHP-62787,SO-62787,INV-32787,C-1079,Fern Hill Bakery & Coffee,2027-03-19,shipped,Kestrel Logistics
+SHP-62788,SO-62788,INV-32788,C-1014,Steilacoom Coffee House,2027-03-19,shipped,Kestrel Logistics
+SHP-62789,SO-62789,INV-32789,C-1087,Midland Coffee House,2027-03-22,shipped,Kestrel Logistics
+SHP-62790,SO-62790,INV-32790,C-1067,Bay Street Bistro,2027-03-18,shipped,Kestrel Logistics
+SHP-62791,SO-62791,INV-32791,C-1010,Mountainview Senior Living,2027-03-18,shipped,Kestrel Logistics
+SHP-62792,SO-62792,INV-32792,C-1038,Juniper Street Coffee House,2027-03-22,shipped,Kestrel Logistics
+SHP-62793,SO-62793,INV-32793,C-1025,Harbor Hill Market,2027-03-18,shipped,Kestrel Logistics
+SHP-62794,SO-62794,INV-32794,C-1092,Union Ave Espresso,2027-03-18,shipped,Kestrel Logistics
+SHP-62795,SO-62795,INV-32795,C-1041,Orchard Deli,2027-03-17,shipped,Kestrel Logistics
+SHP-62796,SO-62796,INV-32796,C-1009,Port of Tacoma Admin Cafe,2027-03-17,shipped,Kestrel Logistics
+SHP-62797,SO-62797,INV-32797,C-1036,Parkland Coffee House,2027-03-18,shipped,Kestrel Logistics
+SHP-62798,SO-62798,INV-32798,C-1006,Cascade Grocers #7,2027-03-19,shipped,Kestrel Logistics
+SHP-62799,SO-62799,INV-32799,C-1025,Harbor Hill Market,2027-03-19,shipped,Kestrel Logistics
+SHP-62800,SO-62800,INV-32800,C-1052,Fife Bistro,2027-03-22,shipped,Kestrel Logistics
+SHP-62801,SO-62801,INV-32801,C-1011,Spanaway Coffee House,2027-03-19,shipped,Kestrel Logistics
+SHP-62802,SO-62802,INV-32802,C-1101,Gig Harbor Bistro,2027-03-18,shipped,Kestrel Logistics
+SHP-62803,SO-62803,INV-32803,C-1085,Lakewood Grocery,2027-03-18,shipped,Kestrel Logistics
+SHP-62804,SO-62804,INV-32804,C-1095,Dash Point Grocery,2027-03-18,shipped,Kestrel Logistics
+SHP-62805,SO-62805,INV-32805,C-1002,Pierce Valley College Dining,2027-03-19,shipped,Kestrel Logistics
+SHP-62806,SO-62806,INV-32806,C-1023,Northshore Espresso,2027-03-22,shipped,Kestrel Logistics
+SHP-62807,SO-62807,INV-32807,C-1074,Juniper Street Co-op,2027-03-19,shipped,Kestrel Logistics
+SHP-62808,SO-62808,INV-32808,C-1023,Northshore Espresso,2027-03-22,shipped,Kestrel Logistics
+SHP-62809,SO-62809,INV-32809,C-1082,McKinley Co-op,2027-03-24,shipped,Kestrel Logistics
+SHP-62810,SO-62810,INV-32810,C-1049,Commencement Bay Market,2027-03-22,shipped,Kestrel Logistics
+SHP-62811,SO-62811,INV-32811,C-1013,Pacific Ave Coffee House,2027-03-22,shipped,Kestrel Logistics
+SHP-62812,SO-62812,INV-32812,C-1010,Mountainview Senior Living,2027-03-19,shipped,Kestrel Logistics
+SHP-62813,SO-62813,INV-32813,C-1021,Juniper Street Bakery & Coffee,2027-03-19,shipped,Kestrel Logistics
+SHP-62814,SO-62814,INV-32814,C-1040,Browns Point Co-op,2027-03-24,shipped,Kestrel Logistics
+SHP-62815,SO-62815,INV-32815,C-1066,Parkland Deli,2027-03-22,shipped,Kestrel Logistics
+SHP-62816,SO-62816,INV-32816,C-1084,Juniper Street Market,2027-03-22,shipped,Kestrel Logistics
+SHP-62817,SO-62817,INV-32817,C-1019,Wright Park Coffee House,2027-03-19,shipped,Kestrel Logistics
+SHP-62818,SO-62818,INV-32818,C-1011,Spanaway Coffee House,2027-03-19,shipped,Kestrel Logistics
+SHP-62819,SO-62819,INV-32819,C-1004,Harborside Markets,2027-03-22,shipped,Kestrel Logistics
+SHP-62820,SO-62820,INV-32820,C-1066,Parkland Deli,2027-03-23,shipped,Kestrel Logistics
+SHP-62821,SO-62821,INV-32821,C-1058,Proctor Bistro,2027-03-22,shipped,Kestrel Logistics
+SHP-62822,SO-62822,INV-32822,C-1051,South End Bistro,2027-03-25,shipped,Kestrel Logistics
+SHP-62823,SO-62823,INV-32823,C-1057,Waller Road Co-op,2027-03-22,shipped,Kestrel Logistics
+SHP-62824,SO-62824,INV-32824,C-1092,Union Ave Espresso,2027-03-22,shipped,Kestrel Logistics
+SHP-62825,SO-62825,INV-32825,C-1089,Ruston Way Kitchen,2027-03-25,shipped,Kestrel Logistics
+SHP-62826,SO-62826,INV-32826,C-1087,Midland Coffee House,2027-03-22,shipped,Kestrel Logistics
+SHP-62827,SO-62827,INV-32827,C-1013,Pacific Ave Coffee House,2027-03-24,shipped,Kestrel Logistics
+SHP-62828,SO-62828,INV-32828,C-1069,Sumner Co-op,2027-03-23,shipped,Kestrel Logistics
+SHP-62829,SO-62829,INV-32829,C-1080,Steilacoom Bistro,2027-03-23,shipped,Kestrel Logistics
+SHP-62830,SO-62830,INV-32830,C-1062,Commencement Bay Bakery & Coffee,2027-03-25,shipped,Kestrel Logistics
+SHP-62831,SO-62831,INV-32831,C-1076,Steilacoom Kitchen,2027-03-24,shipped,Kestrel Logistics
+SHP-62832,SO-62832,INV-32832,C-1044,Gig Harbor Kitchen,2027-03-23,shipped,Kestrel Logistics
+SHP-62833,SO-62833,INV-32833,C-1069,Sumner Co-op,2027-03-24,shipped,Kestrel Logistics
+SHP-62834,SO-62834,INV-32834,C-1087,Midland Coffee House,2027-03-25,shipped,Kestrel Logistics
+SHP-62835,SO-62835,INV-32835,C-1060,South End Grocery,2027-03-22,shipped,Kestrel Logistics
+SHP-62836,SO-62836,INV-32836,C-1005,Cascade Grocers #4,2027-03-22,shipped,Kestrel Logistics
+SHP-62837,SO-62837,INV-32837,C-1090,Ruston Way Grocery,2027-03-22,shipped,Kestrel Logistics
+SHP-62838,SO-62838,INV-32838,C-1086,Proctor Coffee House,2027-03-22,shipped,Kestrel Logistics
+SHP-62839,SO-62839,INV-32839,C-1001,Puget Lutheran Health Cafeteria,2027-03-23,shipped,Kestrel Logistics
+SHP-62840,SO-62840,INV-32840,C-1073,Fife Grocery,2027-03-22,shipped,Kestrel Logistics
+SHP-62841,SO-62841,INV-32841,C-1081,Ruston Way Bakery & Coffee,2027-03-24,shipped,Kestrel Logistics
+SHP-62842,SO-62842,INV-32842,C-1034,Ruston Way Bistro,2027-03-22,shipped,Kestrel Logistics
+SHP-62843,SO-62843,INV-32843,C-1079,Fern Hill Bakery & Coffee,2027-03-22,shipped,Kestrel Logistics
+SHP-62844,SO-62844,INV-32844,C-1010,Mountainview Senior Living,2027-03-22,shipped,Kestrel Logistics
+SHP-62845,SO-62845,INV-32845,C-1100,Union Ave Coffee House,2027-03-22,shipped,Kestrel Logistics
+SHP-62846,SO-62846,INV-32846,C-1097,Wright Park Kitchen,2027-03-22,shipped,Kestrel Logistics
+SHP-62847,SO-62847,INV-32847,C-1075,Eastside Market,2027-03-25,shipped,Kestrel Logistics
+SHP-62848,SO-62848,INV-32848,C-1042,Fircrest Market,2027-03-23,shipped,Kestrel Logistics
+SHP-62849,SO-62849,INV-32849,C-1022,Point Defiance Espresso,2027-03-25,shipped,Kestrel Logistics
+SHP-62850,SO-62850,INV-32850,C-1002,Pierce Valley College Dining,2027-03-24,shipped,Kestrel Logistics
+SHP-62851,SO-62851,INV-32851,C-1056,Ruston Way Coffee House,2027-03-25,shipped,Kestrel Logistics
+SHP-62852,SO-62852,INV-32852,C-1016,Sixth Ave Bistro,2027-03-26,shipped,Kestrel Logistics
+SHP-62853,SO-62853,INV-32853,C-1050,Sumner Cafe,2027-03-23,shipped,Kestrel Logistics
+SHP-62854,SO-62854,INV-32854,C-1017,Fern Hill Market,2027-03-23,shipped,Kestrel Logistics
+SHP-62855,SO-62855,INV-32855,C-1020,Salishan Bistro,2027-03-23,shipped,Kestrel Logistics
+SHP-62856,SO-62856,INV-32856,C-1002,Pierce Valley College Dining,2027-03-25,shipped,Kestrel Logistics
+SHP-62857,SO-62857,INV-32857,C-1036,Parkland Coffee House,2027-03-23,shipped,Kestrel Logistics
+SHP-62858,SO-62858,INV-32858,C-1046,Point Defiance Grocery,2027-03-25,shipped,Kestrel Logistics
+SHP-62859,SO-62859,INV-32859,C-1038,Juniper Street Coffee House,2027-03-23,shipped,Kestrel Logistics
+SHP-62860,SO-62860,INV-32860,C-1013,Pacific Ave Coffee House,2027-03-24,shipped,Kestrel Logistics
+SHP-62861,SO-62861,INV-32861,C-1080,Steilacoom Bistro,2027-03-23,shipped,Kestrel Logistics
+SHP-62862,SO-62862,INV-32862,C-1027,Point Defiance Co-op,2027-03-24,shipped,Kestrel Logistics
+SHP-62863,SO-62863,INV-32863,C-1025,Harbor Hill Market,2027-03-26,shipped,Kestrel Logistics
+SHP-62864,SO-62864,INV-32864,C-1100,Union Ave Coffee House,2027-03-24,shipped,Kestrel Logistics
+SHP-62865,SO-62865,INV-32865,C-1004,Harborside Markets,2027-03-24,shipped,Kestrel Logistics
+SHP-62866,SO-62866,INV-32866,C-1028,Browns Point Kitchen,2027-03-24,shipped,Kestrel Logistics
+SHP-62867,SO-62867,INV-32867,C-1014,Steilacoom Coffee House,2027-03-24,shipped,Kestrel Logistics
+SHP-62868,SO-62868,INV-32868,C-1003,Tacoma Hills School District Food Services,2027-03-24,shipped,Kestrel Logistics
+SHP-62869,SO-62869,INV-32869,C-1099,Salishan Espresso,2027-03-25,shipped,Kestrel Logistics
+SHP-62870,SO-62870,INV-32870,C-1084,Juniper Street Market,2027-03-26,shipped,Kestrel Logistics
+SHP-62871,SO-62871,INV-32871,C-1091,Stadium Bistro,2027-03-24,shipped,Kestrel Logistics
+SHP-62872,SO-62872,INV-32872,C-1067,Bay Street Bistro,2027-03-25,shipped,Kestrel Logistics
+SHP-62873,SO-62873,INV-32873,C-1009,Port of Tacoma Admin Cafe,2027-03-24,shipped,Kestrel Logistics
+SHP-62874,SO-62874,INV-32874,C-1073,Fife Grocery,2027-03-25,shipped,Kestrel Logistics
+SHP-62875,SO-62875,INV-32875,C-1041,Orchard Deli,,held - awaiting pickup date,
+SHP-62876,SO-62876,INV-32876,C-1048,Waller Road Coffee House,2027-03-25,shipped,Kestrel Logistics
+SHP-62877,SO-62877,INV-32877,C-1028,Browns Point Kitchen,2027-03-26,shipped,Kestrel Logistics
+SHP-62878,SO-62878,INV-32878,C-1070,Point Defiance Bistro,2027-03-30,shipped,Kestrel Logistics
+SHP-62879,SO-62879,INV-32879,C-1063,Sumner Deli,2027-03-25,shipped,Kestrel Logistics
+SHP-62880,SO-62880,INV-32880,C-1056,Ruston Way Coffee House,2027-03-29,shipped,Kestrel Logistics
+SHP-62881,SO-62881,INV-32881,C-1005,Cascade Grocers #4,2027-03-26,shipped,Kestrel Logistics
+SHP-62882,SO-62882,INV-32882,C-1022,Point Defiance Espresso,2027-03-30,shipped,Kestrel Logistics
+SHP-62883,SO-62883,INV-32883,C-1080,Steilacoom Bistro,2027-03-26,shipped,Kestrel Logistics
+SHP-62884,SO-62884,INV-32884,C-1097,Wright Park Kitchen,2027-03-25,shipped,Kestrel Logistics
+SHP-62885,SO-62885,INV-32885,C-1017,Fern Hill Market,2027-03-26,shipped,Kestrel Logistics
+SHP-62886,SO-62886,INV-32886,C-1056,Ruston Way Coffee House,2027-03-26,shipped,Kestrel Logistics
+SHP-62887,SO-62887,INV-32887,C-1038,Juniper Street Coffee House,2027-03-30,shipped,Kestrel Logistics
+SHP-62888,SO-62888,INV-32888,C-1024,Bay Street Market,2027-03-26,shipped,Kestrel Logistics
+SHP-62889,SO-62889,INV-32889,C-1016,Sixth Ave Bistro,2027-03-26,shipped,Kestrel Logistics
+SHP-62890,SO-62890,INV-32890,C-1104,Parkland Espresso,2027-03-30,shipped,Kestrel Logistics
+SHP-62891,SO-62891,INV-32891,C-1001,Puget Lutheran Health Cafeteria,2027-03-29,shipped,Kestrel Logistics
+SHP-62892,SO-62892,INV-32892,C-1075,Eastside Market,2027-03-26,shipped,Kestrel Logistics
+SHP-62893,SO-62893,INV-32893,C-1062,Commencement Bay Bakery & Coffee,2027-03-26,shipped,Kestrel Logistics
+SHP-62894,SO-62894,INV-32894,C-1004,Harborside Markets,2027-03-29,shipped,Kestrel Logistics
+SHP-62895,SO-62895,INV-32895,C-1008,Summit Medical Center Cafe,2027-03-26,shipped,Kestrel Logistics
+SHP-62896,SO-62896,INV-32896,C-1079,Fern Hill Bakery & Coffee,2027-03-26,shipped,Kestrel Logistics
+SHP-62897,SO-62897,INV-32897,C-1075,Eastside Market,2027-03-26,shipped,Kestrel Logistics
+SHP-62898,SO-62898,INV-32898,C-1069,Sumner Co-op,2027-03-29,shipped,Kestrel Logistics
+SHP-62899,SO-62899,INV-32899,C-1050,Sumner Cafe,2027-04-01,shipped,Kestrel Logistics
+SHP-62900,SO-62900,INV-32900,C-1052,Fife Bistro,2027-03-30,shipped,Kestrel Logistics
+SHP-62901,SO-62901,INV-32901,C-1090,Ruston Way Grocery,2027-03-31,shipped,Kestrel Logistics
+SHP-62902,SO-62902,INV-32902,C-1084,Juniper Street Market,2027-03-29,shipped,Kestrel Logistics
+SHP-62903,SO-62903,INV-32903,C-1032,Union Ave Kitchen,2027-04-01,shipped,Kestrel Logistics
+SHP-62904,SO-62904,INV-32904,C-1094,Lakewood Market,2027-03-29,shipped,Kestrel Logistics
+SHP-62905,SO-62905,INV-32905,C-1045,McKinley Kitchen,2027-03-29,shipped,Kestrel Logistics
+SHP-62906,SO-62906,INV-32906,C-1043,Steilacoom Deli,2027-03-29,shipped,Kestrel Logistics
+SHP-62907,SO-62907,INV-32907,C-1068,Brookdale Cafe,2027-03-29,shipped,Kestrel Logistics
+SHP-62908,SO-62908,INV-32908,C-1055,Eastside Bakery & Coffee,2027-03-31,shipped,Kestrel Logistics
+SHP-62909,SO-62909,INV-32909,C-1076,Steilacoom Kitchen,2027-03-30,shipped,Kestrel Logistics
+SHP-62910,SO-62910,INV-32910,C-1044,Gig Harbor Kitchen,2027-03-30,shipped,Kestrel Logistics
+SHP-62911,SO-62911,INV-32911,C-1018,University Place Market,2027-03-29,shipped,Kestrel Logistics
+SHP-62912,SO-62912,INV-32912,C-1029,Eastside Kitchen,2027-03-29,shipped,Kestrel Logistics
+SHP-62913,SO-62913,INV-32913,C-1098,Fern Hill Co-op,2027-03-30,shipped,Kestrel Logistics
+SHP-62914,SO-62914,INV-32914,C-1103,Commencement Bay Grocery,2027-03-29,shipped,Kestrel Logistics
+SHP-62915,SO-62915,INV-32915,C-1043,Steilacoom Deli,2027-03-31,shipped,Kestrel Logistics
+SHP-62916,SO-62916,INV-32916,C-1035,Steilacoom Cafe,2027-03-29,shipped,Kestrel Logistics
+SHP-62917,SO-62917,INV-32917,C-1055,Eastside Bakery & Coffee,2027-03-30,shipped,Kestrel Logistics
+SHP-62918,SO-62918,INV-32918,C-1046,Point Defiance Grocery,2027-03-29,shipped,Kestrel Logistics
+SHP-62919,SO-62919,INV-32919,C-1007,Northwest Natural Foods,2027-03-29,shipped,Kestrel Logistics
+SHP-62920,SO-62920,INV-32920,C-1018,University Place Market,2027-03-29,shipped,Kestrel Logistics
+SHP-62921,SO-62921,INV-32921,C-1003,Tacoma Hills School District Food Services,2027-03-29,shipped,Kestrel Logistics
+SHP-62922,SO-62922,INV-32922,C-1009,Port of Tacoma Admin Cafe,2027-03-30,shipped,Kestrel Logistics
+SHP-62923,SO-62923,INV-32923,C-1068,Brookdale Cafe,2027-03-31,shipped,Kestrel Logistics
+SHP-62924,SO-62924,INV-32924,C-1047,Midland Bistro,2027-03-29,shipped,Kestrel Logistics
+SHP-62925,SO-62925,INV-32925,C-1027,Point Defiance Co-op,2027-03-29,shipped,Kestrel Logistics
+SHP-62926,SO-62926,INV-32926,C-1055,Eastside Bakery & Coffee,2027-03-30,shipped,Kestrel Logistics
+SHP-62927,SO-62927,INV-32927,C-1081,Ruston Way Bakery & Coffee,2027-03-31,shipped,Kestrel Logistics
+SHP-62928,SO-62928,INV-32928,C-1027,Point Defiance Co-op,2027-03-29,shipped,Kestrel Logistics
+SHP-62929,SO-62929,INV-32929,C-1021,Juniper Street Bakery & Coffee,2027-03-30,shipped,Kestrel Logistics
+SHP-62930,SO-62930,INV-32930,C-1094,Lakewood Market,2027-03-31,shipped,Kestrel Logistics
+SHP-62931,SO-62931,INV-32931,C-1024,Bay Street Market,2027-03-30,shipped,Kestrel Logistics
+SHP-62932,SO-62932,INV-32932,C-1053,Northshore Cafe,2027-03-30,shipped,Kestrel Logistics
+SHP-62933,SO-62933,INV-32933,C-1015,South End Co-op,2027-04-01,shipped,Kestrel Logistics
+SHP-62934,SO-62934,INV-32934,C-1048,Waller Road Coffee House,2027-04-01,shipped,Kestrel Logistics
+SHP-62935,SO-62935,INV-32935,C-1032,Union Ave Kitchen,2027-03-30,shipped,Kestrel Logistics
+SHP-62936,SO-62936,INV-32936,C-1008,Summit Medical Center Cafe,2027-04-01,shipped,Kestrel Logistics
+SHP-62937,SO-62937,INV-32937,C-1068,Brookdale Cafe,2027-04-01,shipped,Kestrel Logistics
+SHP-62938,SO-62938,INV-32938,C-1024,Bay Street Market,,held - bay 4,
+SHP-62939,SO-62939,INV-32939,C-1071,Brookdale Coffee House,2027-04-02,shipped,Kestrel Logistics
+SHP-62940,SO-62940,INV-32940,C-1012,Lakewood Bakery & Coffee,2027-03-30,shipped,Kestrel Logistics
+SHP-62941,SO-62941,INV-32941,C-1020,Salishan Bistro,2027-03-31,shipped,Kestrel Logistics
+SHP-62942,SO-62942,INV-32942,C-1028,Browns Point Kitchen,,held - awaiting pickup date,
+SHP-62943,SO-62943,INV-32943,C-1084,Juniper Street Market,2027-04-02,shipped,Kestrel Logistics
+SHP-62944,SO-62944,INV-32944,C-1033,Juniper Street Cafe,2027-03-31,shipped,Kestrel Logistics
+SHP-62945,SO-62945,INV-32945,C-1010,Mountainview Senior Living,2027-04-01,shipped,Kestrel Logistics
+SHP-62946,SO-62946,INV-32946,C-1085,Lakewood Grocery,2027-04-02,shipped,Kestrel Logistics
+SHP-62947,SO-62947,INV-32947,C-1055,Eastside Bakery & Coffee,2027-04-01,shipped,Kestrel Logistics
+SHP-62948,SO-62948,INV-32948,C-1012,Lakewood Bakery & Coffee,2027-04-01,shipped,Kestrel Logistics
+SHP-62949,SO-62949,INV-32949,C-1029,Eastside Kitchen,2027-03-31,shipped,Kestrel Logistics
+SHP-62950,SO-62950,INV-32950,C-1029,Eastside Kitchen,2027-04-02,shipped,Kestrel Logistics
+SHP-62951,SO-62951,INV-32951,C-1099,Salishan Espresso,2027-04-01,shipped,Kestrel Logistics
+SHP-62952,SO-62952,INV-32952,C-1017,Fern Hill Market,2027-04-01,shipped,Kestrel Logistics
+SHP-62953,SO-62953,INV-32953,C-1035,Steilacoom Cafe,2027-04-02,shipped,Kestrel Logistics
+SHP-62954,SO-62954,INV-32954,C-1094,Lakewood Market,2027-04-01,shipped,Kestrel Logistics
+SHP-62955,SO-62955,INV-32955,C-1057,Waller Road Co-op,2027-04-01,shipped,Kestrel Logistics
+SHP-62956,SO-62956,INV-32956,C-1016,Sixth Ave Bistro,,packed - awaiting carrier,
+SHP-62957,SO-62957,INV-32957,C-1064,Proctor Cafe,2027-04-02,shipped,Kestrel Logistics
+SHP-62958,SO-62958,INV-32958,C-1001,Puget Lutheran Health Cafeteria,2027-04-01,shipped,Kestrel Logistics
+SHP-62959,SO-62959,INV-32959,C-1084,Juniper Street Market,2027-04-02,shipped,Kestrel Logistics
+SHP-62960,SO-62960,INV-32960,C-1049,Commencement Bay Market,2027-04-01,shipped,Kestrel Logistics
+SHP-62961,SO-62961,INV-32961,C-1028,Browns Point Kitchen,2027-04-02,shipped,Kestrel Logistics
+SHP-62962,SO-62962,INV-32962,C-1099,Salishan Espresso,2027-04-02,shipped,Kestrel Logistics
+SHP-62963,SO-62963,INV-32963,C-1052,Fife Bistro,2027-04-01,shipped,Kestrel Logistics
+SHP-62964,SO-62964,INV-32964,C-1066,Parkland Deli,2027-04-01,shipped,Kestrel Logistics
+SHP-62965,SO-62965,INV-32965,C-1022,Point Defiance Espresso,2027-04-01,shipped,Kestrel Logistics
+SHP-62966,SO-62966,INV-32966,C-1039,Sumner Espresso,2027-04-02,shipped,Kestrel Logistics
+SHP-62967,SO-62967,INV-32967,C-1005,Cascade Grocers #4,2027-04-01,shipped,Kestrel Logistics
+SHP-62968,SO-62968,INV-32968,C-1091,Stadium Bistro,2027-04-01,shipped,Kestrel Logistics
+SHP-62969,SO-62969,INV-32969,C-1071,Brookdale Coffee House,2027-04-02,shipped,Kestrel Logistics
+SHP-62970,SO-62970,INV-32970,C-1045,McKinley Kitchen,2027-04-02,shipped,Kestrel Logistics
+SHP-62971,SO-62971,INV-32971,C-1019,Wright Park Coffee House,2027-03-31,shipped,Kestrel Logistics
+SHP-62972,SO-62972,INV-32972,C-1007,Northwest Natural Foods,2027-04-01,shipped,Kestrel Logistics
+SHP-62973,SO-62973,INV-32973,C-1069,Sumner Co-op,2027-04-01,shipped,Kestrel Logistics
+SHP-62974,SO-62974,INV-32974,C-1067,Bay Street Bistro,,packed - awaiting carrier,
+SHP-62975,SO-62975,INV-32975,C-1090,Ruston Way Grocery,2027-04-02,shipped,Kestrel Logistics
+SHP-62976,SO-62976,INV-32976,C-1074,Juniper Street Co-op,2027-04-01,shipped,Kestrel Logistics
+SHP-62977,SO-62977,INV-32977,C-1054,Brookdale Deli,2027-04-02,shipped,Kestrel Logistics
+SHP-62978,SO-62978,INV-32978,C-1072,Old Town Deli,2027-04-01,shipped,Kestrel Logistics
+SHP-62979,SO-62979,INV-32979,C-1010,Mountainview Senior Living,,packed - awaiting carrier,
+SHP-62980,SO-62980,INV-32980,C-1006,Cascade Grocers #7,2027-04-02,shipped,Kestrel Logistics
+SHP-62981,SO-62981,INV-32981,C-1014,Steilacoom Coffee House,,packed - awaiting carrier,
+SHP-62982,SO-62982,INV-32982,C-1048,Waller Road Coffee House,,packed - awaiting carrier,
+SHP-62983,SO-62983,INV-32983,C-1012,Lakewood Bakery & Coffee,,packed - awaiting carrier,
+SHP-62984,SO-62984,INV-32984,C-1082,McKinley Co-op,,packed - awaiting carrier,
+SHP-62985,SO-62985,INV-32985,C-1043,Steilacoom Deli,2027-04-02,shipped,Kestrel Logistics
+SHP-62986,SO-62986,INV-32986,C-1056,Ruston Way Coffee House,2027-04-02,shipped,Kestrel Logistics
+SHP-62987,SO-62987,INV-32987,C-1026,Sixth Ave Grocery,2027-04-02,shipped,Kestrel Logistics
+SHP-62988,SO-62988,INV-32988,C-1036,Parkland Coffee House,2027-04-02,shipped,Kestrel Logistics
+SHP-62989,SO-62989,INV-32989,C-1055,Eastside Bakery & Coffee,2027-04-02,shipped,Kestrel Logistics
+SHP-62990,SO-62990,INV-32990,C-1034,Ruston Way Bistro,2027-04-02,shipped,Kestrel Logistics
+SHP-62991,SO-62991,INV-32991,C-1089,Ruston Way Kitchen,,packed - awaiting carrier,
+SHP-62992,SO-62992,INV-32992,C-1096,Fircrest Cafe,,packed - awaiting carrier,
+SHP-62993,SO-62993,INV-32993,C-1085,Lakewood Grocery,2027-04-02,shipped,Kestrel Logistics
+SHP-62994,SO-62994,INV-32994,C-1023,Northshore Espresso,2027-04-02,shipped,Kestrel Logistics

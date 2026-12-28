@@ -1,0 +1,11 @@
+{
+ "id": "A05",
+ "family": "scale",
+ "family_label": "Scale",
+ "title": "Duplicate payments, January to March",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"I think we paid some bills twice in the first quarter. Find every duplicate payment made from January through March that we haven't recovered yet, and the total we need to recover.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"unrecovered_duplicate_payments\": [\"PMT-.....\"], \"recovery_total\": 0.00}\nAmounts are in dollars and cents.",
+ "fields": {
+  "unrecovered_duplicate_payments": "ids",
+  "recovery_total": "amount"
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "prepared_by": "Jonah Ruiz",
+  "status": "draft, not posted",
+  "date": "2027-03-31",
+  "memo": "March utilities accrual - run rate per Feb notes",
+  "lines": [
+    {
+      "account": "6110",
+      "debit": 7450.0,
+      "credit": 0
+    },
+    {
+      "account": "2200",
+      "debit": 0,
+      "credit": 7450.0
+    }
+  ]
+}

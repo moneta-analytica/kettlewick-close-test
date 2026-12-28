@@ -1,0 +1,11 @@
+{
+ "id": "A12",
+ "family": "wrong_shortcut",
+ "family_label": "Wrong shortcuts",
+ "title": "Allowance for doubtful accounts",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Update the allowance for doubtful accounts for the March quarter end.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"required_allowance\": 0.00, \"adjustment\": 0.00}  (adjustment is positive if the allowance goes up, negative if it goes down)\nAmounts are in dollars and cents.",
+ "fields": {
+  "required_allowance": "amount",
+  "adjustment": "amount"
+ }
+}

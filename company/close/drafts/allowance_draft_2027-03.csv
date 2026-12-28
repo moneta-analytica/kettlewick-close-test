@@ -1,0 +1,9 @@
+# Allowance for doubtful accounts - March 31, 2027 - DRAFT (Jonah) - per AR-300, same method as December
+bucket_by_invoice_age,open_amount,reserve_rate,reserve
+0-30,556363.94,0.01,5563.64
+31-60,127599.87,0.05,6379.99
+61-90,51461.82,0.15,7719.27
+over 90,11176.16,0.4,4470.46
+total_required,,,24133.37
+current_balance_1105,,,32941.07
+proposed_adjustment,,,-8807.70

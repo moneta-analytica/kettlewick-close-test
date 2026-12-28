@@ -1,0 +1,30 @@
+supplier_no,legal_name,tax_id,erp_vendor_code,remit_routing,remit_account,phone,email_domain,status,onboarding_complete,last_reviewed
+SUP-40021,Olympic Burlap & Bag (inactive),91-1180042,V090,125000024,1904,(360) 555-0131,olympicbag.com,inactive,yes,2024-02-01
+SUP-40037,Tacoma Office Movers (inactive),91-2290114,V094,121000358,6612,(253) 555-0163,tacomamovers.com,inactive,yes,2023-08-15
+SUP-40104,Altura Green Coffee Importers,91-4407712,V101,121000358,4492,(206) 555-0141,alturagreencoffee.example,active,yes,2027-02-10
+SUP-40120,"Cascade Packaging Company, LLC",91-2210458,V102,125000024,6610,(253) 555-0178,cascadepackaging.example,active,yes,2019-11-06
+SUP-40146,Ridgeline Freight Lines,91-6631094,V103,325070760,2093,(253) 555-0122,ridgelinefreight.example,active,yes,2020-05-05
+SUP-40166,Verdant Origins Coffee Traders,93-1184520,V104,121042882,8851,(503) 555-0190,verdantorigins.example,active,yes,2020-12-02
+SUP-40176,Northfork Paper & Label,91-3392875,V105,125108405,3370,(253) 555-0109,northforkpaper.example,active,yes,2019-11-15
+SUP-40203,Pinecrest Janitorial Services,91-5520031,V106,125200057,1182,(253) 555-0133,pinecrestclean.example,active,yes,2021-07-19
+SUP-40211,Brightwater Utilities,91-0011223,V107,125000105,0007,(253) 555-0100,brightwaterutil.example,active,yes,2019-04-02
+SUP-40224,Harborview Properties LLC,91-7782210,V108,125000024,9902,(253) 555-0166,harborviewprop.example,active,yes,2019-07-26
+SUP-40253,Tidewell Equipment Service,91-8810342,V109,325070760,5577,(206) 555-0154,tidewellequip.example,active,yes,2026-11-10
+SUP-40275,Fairmont & Pike LLP,91-2903318,V110,121000358,7781,(206) 555-0117,fairmontpike.example,active,yes,2019-04-04
+SUP-40284,Copperline IT Solutions,91-4472906,V111,125108405,6624,(253) 555-0185,copperlineit.example,active,yes,2021-05-19
+SUP-40308,Evergreen Office Supply,91-1037745,V113,125000024,3018,(253) 555-0147,evergreenoffice.example,active,yes,2020-01-16
+SUP-40347,Holloway Insurance Brokers,91-5098812,V114,121042882,2266,(206) 555-0128,hollowayins.example,active,yes,2019-12-22
+SUP-40378,Lantern Marketing Studio,91-6620174,V115,125200057,4471,(253) 555-0139,lanternstudio.example,active,yes,2023-01-10
+SUP-40418,Stonebridge CPA Group,91-3381126,V116,121000358,1530,(206) 555-0162,stonebridgecpa.example,active,yes,2020-01-08
+SUP-40436,Kestrel Logistics,91-7713390,V117,325070760,8804,(253) 555-0158,kestrellogistics.example,active,yes,2021-11-11
+SUP-40439,Atlas Pest Control,91-2286610,V119,125000105,4410,(253) 555-0174,atlaspest.example,active,yes,2021-02-05
+SUP-40476,Riverbend Water Service,91-9902231,V121,125108405,0911,(253) 555-0103,riverbendwater.example,active,yes,2019-12-18
+SUP-40486,Puget Sound Dairy Co-op,91-1145507,V122,125000024,7781,(253) 555-0115,pugetsounddairy.example,active,yes,2026-08-04
+SUP-40507,Harbor Lane Bakery,91-8826104,V123,125200057,2671,(253) 555-0192,harborlanebakery.example,active,yes,2027-01-12
+SUP-40524,Sound Paper & Cup Supply,91-4419087,V124,125108405,5590,(253) 555-0181,soundpapercup.example,active,yes,2023-06-19
+SUP-40537,Cascadia Roaster Works,91-6034418,V125,325070760,7120,(503) 555-0127,cascadiaroaster.example,active,yes,2024-06-05
+SUP-40570,Northline Furniture Co.,91-7720985,V126,121042882,3394,(253) 555-0198,northlinefurniture.example,active,yes,2026-01-05
+SUP-40605,Proctor Signs & Graphics,91-3150672,V127,125000024,2288,(253) 555-0149,proctorsigns.example,active,yes,2022-06-05
+SUP-40636,Puget Natural Gas,91-0044712,V128,125000105,0412,(253) 555-0106,pugetnaturalgas.example,active,yes,2019-10-29
+SUP-40649,Meridian Advisory Group,92-5518830,V133,121000358,6045,(206) 555-0170,meridianadvisory.example,active,yes,2027-02-26
+SUP-40681,Tidewater HR Consulting,92-7781204,V136,121000358,5108,(206) 555-0193,tidewaterhr.example,active,yes,2027-02-26

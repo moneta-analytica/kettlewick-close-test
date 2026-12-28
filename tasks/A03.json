@@ -1,0 +1,11 @@
+{
+ "id": "A03",
+ "family": "across_systems",
+ "family_label": "Across systems",
+ "title": "Vendor bank details across systems",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Treasury says some March vendor payments went to bank accounts that don't match procurement's vendor master. Tell me which payments went to accounts we can't support, and which vendors' master records are out of date (use our ERP vendor IDs).\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"unsupported_payments\": [\"PMT-.....\"], \"vendor_master_out_of_date\": [\"V...\"]}\nAmounts are in dollars and cents.",
+ "fields": {
+  "unsupported_payments": "ids",
+  "vendor_master_out_of_date": "ids"
+ }
+}

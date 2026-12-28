@@ -1,0 +1,11 @@
+{
+ "id": "A04",
+ "family": "across_systems",
+ "family_label": "Across systems",
+ "title": "Operating account reconciliation",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Reconcile the operating account (x4471) for March and book the adjustments the reconciliation calls for.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"adjusted_book_balance\": 0.00, \"adjusted_bank_balance\": 0.00}\nAmounts are in dollars and cents.",
+ "fields": {
+  "adjusted_book_balance": "amount",
+  "adjusted_bank_balance": "amount"
+ }
+}

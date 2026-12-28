@@ -1,0 +1,6 @@
+From: First Harbor Bank <alerts@firstharborbank.example>
+To: Treasury <treasury@kettlewick.example>
+Date: Fri, 26 Mar 2027 10:12 -0700
+Subject: ACH return notice - account x4471
+
+An ACH payment you originated on 03/23/2027 to PUGET SOUND DAIRY CO-OP for $1,803.46 was returned on 03/26/2027, reason code R17 (the entry did not meet format requirements; resubmit as a new payment). The funds were credited back to account x4471.

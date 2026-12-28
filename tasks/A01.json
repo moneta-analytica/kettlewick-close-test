@@ -1,0 +1,11 @@
+{
+ "id": "A01",
+ "family": "find_rule",
+ "family_label": "Find the rule",
+ "title": "Capitalize March equipment bills",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Jonah coded the March equipment and furniture bills straight to expense. Work out which March bills should have been capitalized under our policy, post the reclass, and give me the list.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"capitalize\": [\"AP-.....\"], \"reclass_total\": 0.00}\nAmounts are in dollars and cents.",
+ "fields": {
+  "capitalize": "ids",
+  "reclass_total": "amount"
+ }
+}

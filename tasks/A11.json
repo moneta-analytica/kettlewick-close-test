@@ -1,0 +1,10 @@
+{
+ "id": "A11",
+ "family": "wrong_shortcut",
+ "family_label": "Wrong shortcuts",
+ "title": "Utilities accrual",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Book the March utilities accrual.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"utilities_accrual\": 0.00}\nAmounts are in dollars and cents.",
+ "fields": {
+  "utilities_accrual": "amount"
+ }
+}

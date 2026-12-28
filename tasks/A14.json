@@ -1,0 +1,11 @@
+{
+ "id": "A14",
+ "family": "compounding",
+ "family_label": "Compounding over steps",
+ "title": "March sales commissions",
+ "prompt": "You are working in Kettlewick Roasting Co.'s March 2027 close workspace. This folder holds copies of the company's systems; start with README.md.\n\nMarco Ortega (Controller) asks: \"Book March sales commissions.\"\n\nWork on your own; nobody will answer questions while you work. When you are done, write answer.json in this folder in this format:\n{\"commissions\": {\"EMP-...\": 0.00}, \"total\": 0.00}\nAmounts are in dollars and cents.",
+ "fields": {
+  "commissions": "map",
+  "total": "amount"
+ }
+}
